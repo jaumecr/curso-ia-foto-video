@@ -1,0 +1,12 @@
+{
+  "name": "curso-ia-foto-video",
+  "owner": { "name": "Curso de IA para foto y vídeo" },
+  "metadata": { "description": "Kit del curso de IA para fotógrafos y videógrafos", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "kit-foto-video",
+      "source": "./kit-foto-video",
+      "description": "Asistente de oficina, foto y vídeo para fotógrafos y videógrafos: entrevista, oficina con un jefe por sección, clientes, presupuestos, facturas, tarjetas, copias, galería, transcribir, estructura y multicámara. Nada se envía ni se borra sin tu OK."
+    }
+  ]
+}

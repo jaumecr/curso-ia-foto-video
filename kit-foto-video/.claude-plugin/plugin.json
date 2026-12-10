@@ -1,0 +1,9 @@
+{
+  "name": "kit-foto-video",
+  "version": "1.0.2",
+  "description": "Asistente de oficina para fotógrafos y videógrafos: te entrevista para conocer tu negocio, contesta a tus clientes con tu tono y prepara presupuestos con tus precios. Nada se envía sin tu OK.",
+  "author": {
+    "name": "Curso de IA para foto y vídeo"
+  },
+  "keywords": ["fotografía", "vídeo", "bodas", "eventos", "clientes", "presupuestos"]
+}
